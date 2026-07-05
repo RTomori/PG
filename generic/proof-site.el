@@ -48,7 +48,7 @@
       (easycrypt "EasyCrypt" "ec" "\\.eca?\\'")
       (phox "PhoX" "phx" nil (".phi" ".pho"))
       (qrhl "qRHL" "qrhl")
-
+      (abella "Abella" ".thm")
       ;; Cut-and-paste management only
 
       (pgshell	 "PG-Shell" "pgsh")
